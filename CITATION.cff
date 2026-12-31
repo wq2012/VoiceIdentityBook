@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: If you reference this book in your research or course materials, please cite it as below.
+title: 'Voice Identity Techniques: From Core Algorithms to Engineering Practice (声纹技术：从核心算法到工程实践)'
+repository-code: https://github.com/wq2012/VoiceIdentityBook
+url: https://item.jd.com/12970526.html
+authors:
+- &id001
+  family-names: Wang
+  given-names: Quan
+  email: quanw@google.com
+  orcid: https://orcid.org/0000-0001-5483-0243
+keywords:
+- voice identity
+- speaker recognition
+- speaker diarization
+- textbook
+preferred-citation:
+  type: book
+  title: 'Voice Identity Techniques: From Core Algorithms to Engineering Practice (声纹技术：从核心算法到工程实践)'
+  authors:
+  - *id001
+  publisher:
+    name: Publishing House of Electronics Industry (电子工业出版社)
+  year: 2020
+  month: 9
+  isbn: 978-7-121-39529-1
+  url: https://item.jd.com/12970526.html
