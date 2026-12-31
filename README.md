@@ -89,6 +89,23 @@ ISBN：9787121395291
 >
 > **——科幻作家，雨果奖得主  郝景芳**
 
+## 配套开源项目与预训练模型
+
+本书出版后，作者围绕声纹识别、说话人日志与个性化语音前端持续开源了一系列工程框架、论文复现与 100+ 预训练模型，欢迎读者结合本书与课程使用：
+
+* **声纹识别（Speaker Recognition）**：
+  * [**FlaxSpeaker**](https://github.com/wq2012/FlaxSpeaker)（[技术报告 arXiv:2612.45261](https://arxiv.org/abs/2612.45261)｜[61 个预训练模型](https://huggingface.co/collections/wq2012/flaxspeaker)）：基于 JAX/Flax 的现代开源声纹验证与说话人日志框架，涵盖 GE2E、ArcFace、Dr-Vectors、PFAS、SimAM-ERes2Conformer 等 7 种主干网络，并支持零 JAX 依赖的 ONNX / TFLite 端侧部署。
+  * [**SpeakerRecognitionFromScratch**](https://github.com/wq2012/SpeakerRecognitionFromScratch)：课程配套 PyTorch 极简入门版，适合初学者从零动手理解核心流程。
+  * [**wav2x**](https://github.com/wq2012/wav2x) / [**SpeakerVerSim**](https://github.com/wq2012/SpeakerVerSim)：轻量级 Conformer 声纹/语种特征提取与声纹系统版本迁移仿真工具。
+* **声纹分割聚类 / 说话人日志（Speaker Diarization）**：
+  * [**diarizers**](https://github.com/diarizers-community/diarizers)（[音频在线 Demo](https://huggingface.co/spaces/diarizers-community/diarizers)｜[DiarizationLM-Gemma-4 模型](https://huggingface.co/diarizers-community)）：Apache-2.0 全栈多语种 ASR + 词级强制对齐 + 说话人日志 + DiarizationLM 大模型后处理框架。
+  * [**SpectralCluster**](https://github.com/wq2012/SpectralCluster) / [**LinksCluster**](https://github.com/wq2012/LinksCluster)：论文配套的谱聚类（含约束谱聚类与多阶段流式聚类）及高维在线聚类 Python 库。
+  * [**SimpleDER**](https://github.com/wq2012/SimpleDER) / [**mdeval**](https://github.com/wq2012/mdeval)：轻量级 DER/JER/WDER 及纯 Python 版 NIST `md-eval` 评测库。
+  * [**awesome-diarization**](https://github.com/wq2012/awesome-diarization)：全网最全的说话人日志论文、开源库与数据集导航。
+* **个性化语音前端与扩展应用**：
+  * [**personal_vad**](https://github.com/wq2012/personal_vad)（[13 个预训练模型](https://huggingface.co/collections/wq2012/personal-vad-6ac3b08d8ab3015b4a5694bf)｜[在线 Demo](https://huggingface.co/spaces/wq2012/personal_vad)｜[awesome-personal-vad](https://github.com/wq2012/awesome-personal-vad)）：Personal VAD 1.0 & 2.0 完整开源复现。
+  * [**tec**](https://github.com/wq2012/tec)（[在线 Demo](https://huggingface.co/spaces/wq2012/tec)）& [**wavenet_coding**](https://github.com/wq2012/wavenet_coding)（[在线 Demo](https://huggingface.co/spaces/wq2012/wavenet-coding-demo)）：文本回声消除（TEC）与 WaveNet 低码率语音编码开源复现。
+
 ## 思考与练习参考答案
 
 ### 第一章
